@@ -3,11 +3,11 @@
   "name": "Emporia Vue",
   "codeowners": ["@magico13"],
   "config_flow": true,
-  "documentation": "https://github.com/magico13/ha-emporia-vue",
+  "documentation": "https://github.com/jerryhjones/ha-emporia-vue",
   "integration_type": "hub",
   "iot_class": "cloud_polling",
-  "issue_tracker": "https://github.com/magico13/ha-emporia-vue/issues",
-  "requirements": ["pyemvue==0.18.9", "boto3>=1.37.1,<1.43.0"],
+  "issue_tracker": "https://github.com/jerryhjones/ha-emporia-vue/issues",
+  "requirements": ["pyemvue @ https://github.com/jerryhjones/PyEmVue/releases/download/v0.18.9-jj.1/pyemvue-0.18.9%2Bjj.1-py3-none-any.whl", "boto3>=1.37.1,<1.43.0"],
   "single_config_entry": true,
-  "version": "0.12.3"
+  "version": "0.12.4-jj.2"
 }

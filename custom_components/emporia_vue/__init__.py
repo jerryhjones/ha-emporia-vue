@@ -54,7 +54,7 @@ from .const import (
 
 _LOGGER: logging.Logger = logging.getLogger(__name__)
 
-PLATFORMS: list[str] = ["sensor", "switch", "number"]
+PLATFORMS: list[str] = ["sensor", "switch", "number", "binary_sensor"]
 SENSITIVE_CONFIG_KEYS = {
     CONF_PASSWORD,
     CONF_ID_TOKEN,

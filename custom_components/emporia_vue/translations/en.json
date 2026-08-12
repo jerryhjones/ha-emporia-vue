@@ -65,6 +65,11 @@
                 "name": "Current Limit"
             }
         },
+        "binary_sensor": {
+            "charger_schedule": {
+                "name": "Schedule"
+            }
+        },
         "sensor": {
             "charger_status": {
                 "name": "Status"
